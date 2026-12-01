@@ -126,27 +126,27 @@ Vì Pain B đau hơn nhiều so với Pain A, sản phẩm không nên tập tru
 
 ---
 
-## 5. Reflection (Bài thu hoạch cá nhân của từng thành viên)
+## 5. Reflection (Bài thu hoạch theo buổi phỏng vấn)
 
-### Thành viên 1: Nguyễn Văn An (Mã HV: 2501234)
+### Buổi 01 — Trần Hữu Tài (2A202603944)
 
 1. **Nhìn ra điều gì mới:** Qua phỏng vấn, em nhận ra giả thuyết ban đầu của nhóm về việc user "dở tính toán nhẩm nên ngại cất tiền" là hoàn toàn chủ quan. Người dùng thực tế nhẩm chi tiêu rất nhanh, nỗi đau thực sự của họ đến từ các sự cố bất ngờ như hỏng xe hay ốm đau khiến khoản tiền tính sẵn bị vỡ đê.
 2. **Câu hỏi hiệu quả & Điểm lỡ tín hiệu:** Câu hỏi *"Điều gì thường khiến bạn tiêu lẹm vào khoản đã định để dành nhất?"* đã giúp user mở lòng kể rất chi tiết về các vụ hỏng xe, ốm đau. Tuy nhiên, ở đoạn user nói về việc ăn ít đi vào cuối tháng, em đã phản xạ hơi nhanh mà chưa đào sâu xem họ cảm thấy áp lực tâm lý ra sao.
 3. **Thay đổi nếu phỏng vấn lại:** Em sẽ tập trung hỏi sâu hơn vào ranh giới giữa "chi tiêu ngẫu hứng" và "chi phí phát sinh bắt buộc" để định hình chính xác tính năng khóa tiền cần linh hoạt đến mức nào.
 
-### Thành viên 2: Trần Thị Bình (Mã HV: 2501235)
+### Buổi 02 — Trần Hữu Tài (2A202603944) và Đồng Văn Quyến (2A202603769)
 
 1. **Nhìn ra điều gì mới:** Em bất ngờ khi thấy có những user có kỷ luật tài chính cực kỳ sắt đá (3 năm không tiêu lẹm một đồng). Điều này giúp nhóm hiểu rằng giải pháp không thuộc dạng "one-size-fits-all", mà cần phân loại rõ nhóm user thực sự cần hỗ trợ kỷ luật.
 2. **Câu hỏi hiệu quả & Điểm lỡ tín hiệu:** Câu hỏi về lần gần nhất phải rút tiền tiết kiệm ra tiêu giúp khai thác được insight đắt giá về lý do y tế/thăm bệnh. Điểm lỡ là khi user nhắc đến chuyện mua cổ phiếu để tiết kiệm, em chưa đào sâu xem rào cản khi họ chuyển từ app ngân hàng sang app chứng khoán là gì.
 3. **Thay đổi nếu phỏng vấn lại:** Em sẽ tuyển thêm đối tượng sinh viên hoàn toàn phụ thuộc vào trợ cấp gia đình để so sánh xem nỗi đau chi phí phát sinh của họ có khác biệt so với người đã đi làm hay không.
 
-### Thành viên 3: Lê Hoàng Cường (Mã HV: 2501236)
+### Buổi 03 — Đồng Văn Quyến (2A202603769)
 
 1. **Nhìn ra điều gì mới:** Bài học lớn nhất của em là rào cản về Bảo mật (Privacy). Dù nhóm chưa hề pitch tính năng, nhưng khi thảo luận đến việc tự động trích tiền, user đã lập tức bật chế độ phòng thủ về rủi ro lộ số dư tài khoản. Nỗi đau về niềm tin bảo mật đôi khi còn lớn hơn nỗi đau chi tiêu.
 2. **Câu hỏi hiệu quả & Điểm lỡ tín hiệu:** Câu hỏi story opener *"Kể cho mình nghe lần gần nhất cách đây 2 ngày bạn mở app..."* rất tốt vì neo đúng vào sự kiện vừa xảy ra (vừa đi học về tiêu gấp 3 lần). Chỗ lỡ tín hiệu là em hơi sa đà vào giải thích cơ chế app khi user đặt câu hỏi ngược lại.
 3. **Thay đổi nếu phỏng vấn lại:** Em sẽ giữ phản xạ Deflect tốt hơn, tuyệt đối không giải thích hay phân tích sâu về công nghệ AI để tránh lái góc nhìn của người được phỏng vấn.
 
-### Thành viên 4: Phạm Minh Đức (Mã HV: 2501237)
+### Buổi 04 — Đồng Văn Quyến (2A202603769)
 
 1. **Nhìn ra điều gì mới:** Phỏng vấn thực tế chứng minh quy trình Problem Interview cực kỳ giá trị để giết chết các giả thuyết "hồng ngọc" của team. Nhóm từng nghĩ Pain A rất hay nhưng thực tế Pain B mới là nguyên nhân cốt lõi.
 2. **Câu hỏi hiệu quả & Điểm lỡ tín hiệu:** Các câu hỏi trong Probe bank (*"Lúc đó chuyện gì xảy ra tiếp theo?", "Bạn xoay sở thế nào?"*) giúp em khai thác được các hành vi xoay sở thực tế của user (bán cổ phiếu, ăn ít đi, vay mượn).
