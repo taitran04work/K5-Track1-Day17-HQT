@@ -1,4 +1,4 @@
-# Transcript Phỏng vấn — 2501236 (Lê Hoàng Cường)
+# Transcript Phỏng vấn — Buổi 03 — Đồng Văn Quyến (Mã HV: 2A202603769)
 
 [00:00] Interviewer: Chào bạn, cho mình xin phép ghi âm buổi phỏng vấn hôm nay nhé?
 [00:04] Interviewee: Vâng, em đồng ý ạ.

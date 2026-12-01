@@ -1,4 +1,4 @@
-# Interview Record — 2501236 (Lê Hoàng Cường)
+# Interview Record — Buổi 03 — Đồng Văn Quyến (Mã HV: 2A202603769)
 
 * **Mã người tham gia:** Interviewee 03
 * **Đúng tiêu chí tuyển:** Có (Người trẻ dùng app ngân hàng, tự quản lý chi tiêu)

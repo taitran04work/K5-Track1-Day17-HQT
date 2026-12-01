@@ -1,4 +1,4 @@
-# Transcript Phỏng vấn — 2501234 (Nguyễn Văn An)
+# Transcript Phỏng vấn — Buổi 01 — Trần Hữu Tài (Mã HV: 2A202603944)
 
 [00:00] Interviewer: Ờ xin chào cậu. Để có thể thực hiện cho buổi học ngày hôm nay thì mình xin phép ghi âm để phục vụ nội dung cho bài học. Bản ghi này sẽ không được chia sẻ công khai. Cậu có đồng ý không ạ?
 [00:08] Interviewee: Ok mình đồng ý.

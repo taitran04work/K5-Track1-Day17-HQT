@@ -1,4 +1,4 @@
-# Interview Record — 2501237 (Phạm Minh Đức)
+# Interview Record — Buổi 04 — Đồng Văn Quyến (Mã HV: 2A202603769)
 
 * **Mã người tham gia:** Interviewee 04
 * **Đúng tiêu chí tuyển:** Có (Người trẻ dùng app ngân hàng, tự quản lý chi tiêu)
